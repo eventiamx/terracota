@@ -2,7 +2,7 @@
   document.body.classList.add('locked');
 
   /* ====== DATOS DE LA BODA (EDITA AQUÍ) ====== */
-  var EVENT = { year: 2026, month: 11, day: 23, hour: 17, minute: 0, tz: '-06:00' };
+  var EVENT = { year: 2027, month: 11, day: 23, hour: 17, minute: 0, tz: '-06:00' };
   var MESES = ['ENERO','FEBRERO','MARZO','ABRIL','MAYO','JUNIO','JULIO','AGOSTO','SEPTIEMBRE','OCTUBRE','NOVIEMBRE','DICIEMBRE'];
   var pad = function(n){ return String(n).padStart(2,'0'); };
   var target = Date.parse(EVENT.year+'-'+pad(EVENT.month)+'-'+pad(EVENT.day)+'T'+pad(EVENT.hour)+':'+pad(EVENT.minute)+':00'+EVENT.tz);
