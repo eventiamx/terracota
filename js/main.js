@@ -35,8 +35,8 @@
   tick(); setInterval(tick, 1000);
 
   /* ====== REPRODUCTOR DE MÚSICA (YOUTUBE API) ====== */
-  var MUSIC_URL = 'https://youtu.be/P61FN0qUmE0';
-  var BACKUP    = ['https://youtu.be/qSE7kUEDXrk'];
+  var MUSIC_URL = 'https://youtu.be/tgVYh94QH8k?si=yLLjiiH2ZvWhRNm4';
+  var BACKUP    = ['https://youtu.be/tgVYh94QH8k?si=yLLjiiH2ZvWhRNm4'];
 
   var pp = document.getElementById('pp'), mbtn = document.getElementById('mbtn');
   var prog = document.getElementById('prog'), tcur = document.getElementById('tcur'), tdur = document.getElementById('tdur'), bar = document.getElementById('bar');
